@@ -70,6 +70,8 @@ Tallenna kotihakemistoosi nimellä kaiku, anna tiedostolle suoritusoikeus ja kok
 
 HUOM: parametrien määrä voi olla mikä vaan, pitää toimia monella tai vähällä.
 
+Ohje parametrien lukemiseen löytyy [täältä](http://www.dartmouth.edu/~rc/classes/ksh/arguments.html)
+
 # 2 [bash-scripts]
 
 Luo kotihakemistoosi hakemisto scripts ja siirrä kaiku-skripti (tiedosto) sinne.
