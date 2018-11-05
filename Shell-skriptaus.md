@@ -143,7 +143,7 @@ Ei hätää, ImageMagick hoitaa kaiken puolestasi, sinun tarvitsee vain käsitel
 
 Skripti ON PARASTA tehdä osissa. Ensimmäinen versio osaa vain yhden tiedoston kerrallaan, toinen versio monta, kolmas versio siirtää "600x" tms merkinnän tiedostonimen loppuun niin että aakkosjärjestys säilyy oikeana, neljäs versio tallentaa uudet kuvatiedostot aina nykyiseen hakemistoon, ei siihen jossa alkuperäiset kuvatiedostot ovat (ImageMagickin oletus).
 
-**Yritä toteuttaa mahdollisimman moni seuraavasta ominaisuudesta:
+Yritä toteuttaa mahdollisimman moni seuraavista ominaisuuksista:
 
 - thumb 300x megatron.jpg → 300x-megatron.jpg
 - thumb 300x *.jpg → {300x-megaman.jpg, 300x-megatron.jpg}
