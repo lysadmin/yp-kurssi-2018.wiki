@@ -60,7 +60,7 @@ Todo: ei vissiin toimi :(
 
 Nyt kun olet käyttänyt ssh:ta ja kavereita, alkaa jo ärsyttää salasanan syöttäminen jatkuvasti. Niin ärsyttää muitakin, ja ratkaisu on julkinen+salainen avainpari.
 
-Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain **AD** hakemistoon ~/.ssh. 
+Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain **milou**-palvelimen hakemistoon ~/.ssh. 
 
 Testaa: `ssh tunnus@milou`.
 
