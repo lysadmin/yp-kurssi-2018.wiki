@@ -2,6 +2,8 @@
 
 Tällä viikolla harjoitellaan etäyhteyden ottamista palvelimelle. Harjoituspalvelimena toimii atk-luokan nurkassa sijaitseva tietokone milou, jolle on luotu harjoittelua tunnukset, joilla kirjautuminen onnistuu.
 
+**Harjoituksia ei siis tehdä mahdollisella lyseon tunnuksella, jos sellaisen omistat, vaan tätä varten jaettu käyttäjätunnus on lapulla jokaisen koneen edessä.**
+
 Muista, että joka komennosta saa ohjeita kirjoittamalla man **komento** esim. man scp
 
 # 1 [ssh-milou]
