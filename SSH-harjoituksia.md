@@ -81,4 +81,4 @@ Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei ni
 
 **Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan koko hakemisto, ei vain sen sisältöä.
 
-Kaipaatko lisää? Nämä tehtävät oli kopioitu Helsingin yliopiston Tietojenkäsittelytieteen laitoksen Tietokone työvälineenä -kurssin materiaalista. Sieltä löytyy kaikenlaisia tämän kurssin aihealueita käsitteleviä tehtäviä. Tehdään niistä vielä lisää meille sopiviksi mukautettuja versioita seuraaville oppitunneille.
+Kaipaatko lisää? Nämä tehtävät oli kopioitu Helsingin yliopiston Tietojenkäsittelytieteen laitoksen Tietokone työvälineenä -kurssin materiaalista. Sieltä löytyy [vaikka mitä](https://github.com/HY-TKTL/lapio-2017/wiki).
