@@ -20,6 +20,18 @@ ssh **omatunnus**@192.168.1.3
 
 molemmat saavat aikaan saman asian.
 
+
+Kun olet kirjautunut, komentorivillä näkyy:
+
+tunnus@milou:~$
+
+kun haluat kirjautua ulos, kirjoita: logout
+
+tai paina ctrl+d
+
+
+kun haluat kirjautua ulos, kirjoita 
+
 # 2 [scp]
 
 Siirrä (siis kopioi) tiedosto (tai hakemisto) komentorivitse paikalliselta koneelta palvelimelle. Tämä tehdään komennolla scp.
