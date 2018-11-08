@@ -54,7 +54,7 @@ Testaa: `ssh tunnus@milou`.
 
 Itse asiassa ssh ei ole pelkästään komentorivi, vaan sen kautta voidaan välittää myös graafinen X11-ympäristö! Toimii suorilta Ubuntussa ja macOS:ssä, kunhan asennat siihen X11:n (macOS:n asennuslevyltä tai uudemman [XQuartzin](http://xquartz.macosforge.org/landing/)). Windowsiin pitää asentaa rankempi [X11-palvelin](http://freedesktop.org/wiki/CygwinX/), tätäkään ei olla testattu.
 
-Komenna: `ssh -Y laitos` (tai `ssh -Y tunnus@shell.cs.helsinki.fi` jos et tehnyt edellisiä tehtäviä)
+Komenna: `ssh -Y tunnus@milou`
 
 Kokeile käynnistää mikä tahansa graafinen ohjelma, esim. Chromium-selain komennolla `chromium-browser`.
 
@@ -64,8 +64,8 @@ Kopioi ohjelmalla [rsync](http://en.wikipedia.org/wiki/Rsync) jokin n. 1–10 me
 
 Kun saat kopioinnin onnistumaan, suorita sama komento uudestaan ja katso onko nopeampi! Rsync ei oletuksena onnistuessaan tulosta mitään näytölle. Siksi alla `--progress`, kokeile myös `-v`.
 
-1. `rsync --progress isohko_tiedosto laitos:`
-2. `rsync --progress isohko_tiedosto laitos:`
+1. `rsync --progress isohko_tiedosto tunnus@milou:`
+2. `rsync --progress isohko_tiedosto tunnus@milou:`
 
 Eli siirrä SAMA tiedosto uudestaan! Kumpi oli nopeampi?
 
